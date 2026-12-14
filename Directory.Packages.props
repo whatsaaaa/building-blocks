@@ -11,14 +11,14 @@
 
 	<!-- Microsoft.Extensions abstractions the libraries use, and the implementations tests and samples use. -->
 	<ItemGroup>
-		<PackageVersion Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="11.0.0" />
-	    <PackageVersion Include="Microsoft.Extensions.Logging.Abstractions" Version="11.0.0" />
-	    <PackageVersion Include="Microsoft.Extensions.Hosting.Abstractions" Version="11.0.0" />
-	    <PackageVersion Include="Microsoft.Extensions.Options.ConfigurationExtensions" Version="11.0.0" />
-	    <PackageVersion Include="Microsoft.Extensions.DependencyInjection" Version="11.0.0" />
-	    <PackageVersion Include="Microsoft.Extensions.Logging" Version="11.0.0" />
-	    <PackageVersion Include="Microsoft.Extensions.Configuration" Version="11.0.0" />
-	    <PackageVersion Include="Microsoft.Extensions.TimeProvider.Testing" Version="11.0.1" />
+		<PackageVersion Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="11.0.1" />
+	    <PackageVersion Include="Microsoft.Extensions.Logging.Abstractions" Version="11.0.1" />
+	    <PackageVersion Include="Microsoft.Extensions.Hosting.Abstractions" Version="11.0.1" />
+	    <PackageVersion Include="Microsoft.Extensions.Options.ConfigurationExtensions" Version="11.0.1" />
+	    <PackageVersion Include="Microsoft.Extensions.DependencyInjection" Version="11.0.1" />
+	    <PackageVersion Include="Microsoft.Extensions.Logging" Version="11.0.1" />
+	    <PackageVersion Include="Microsoft.Extensions.Configuration" Version="11.0.1" />
+	    <PackageVersion Include="Microsoft.Extensions.TimeProvider.Testing" Version="11.1.0" />
 	</ItemGroup>
 
 	<!-- Use-case pipeline: validation and decorator registration. -->
@@ -30,7 +30,7 @@
 
   <!-- Data access: EF Core on PostgreSQL with snake_case names. -->
   <ItemGroup>
-    <PackageVersion Include="Microsoft.EntityFrameworkCore.Relational" Version="11.0.0" />
+    <PackageVersion Include="Microsoft.EntityFrameworkCore.Relational" Version="11.0.1" />
     <PackageVersion Include="Npgsql.EntityFrameworkCore.PostgreSQL" Version="10.0.4" />
     <PackageVersion Include="EFCore.NamingConventions" Version="11.0.0" />
   </ItemGroup>
@@ -53,7 +53,7 @@
 
   <!-- Tests: xUnit v3 and a PostgreSQL container. -->
   <ItemGroup>
-    <PackageVersion Include="xunit.v3" Version="4.0.3" />
+    <PackageVersion Include="xunit.v3" Version="4.0.4" />
     <PackageVersion Include="Testcontainers.PostgreSql" Version="4.17.0" />
   </ItemGroup>
 </Project>
